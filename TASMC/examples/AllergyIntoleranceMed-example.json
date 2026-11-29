@@ -2,7 +2,7 @@
   "resourceType": "AllergyIntolerance",
   "meta": {
     "profile": [
-      "http://fhir.tasmc.health.gov.il/StructureDefinition/tasmc-med-allergy-intolerance"
+      "http://fhir.tasmc.org.il/StructureDefinition/tasmc-med-allergy-intolerance"
     ],
     "security": [
       {
@@ -13,7 +13,7 @@
   },
   "identifier": [
     {
-      "system": "http://fhir.tasmc.health.gov.il/Identifier/med-allergy-intolerance",
+      "system": "http://fhir.tasmc.org.il/Identifier/cml-med-allergy-intolerance",
       "value": "99887766",
       "type": {
         "coding": [
@@ -56,7 +56,7 @@
         "display": "Allergy to benzylpenicillin (finding)"
       },
       {
-        "system": "http://fhir.tasmc.health.gov.il/cs/med-cml-code",
+        "system": "http://fhir.tasmc.org.il/cs/med-cml-code",
         "code": "cml-123"
       }
     ]
@@ -66,6 +66,9 @@
   },
   "encounter": {
     "reference": "Encounter/MR.CML.98765"
+  },
+  "recorder": {
+    "reference": "Practitioner/31856594"
   },
   "recordedDate": "2026-04-15T08:30:00Z",
   "extension": [
@@ -97,12 +100,13 @@
         {
           "coding": [
             {
-              "system": "http://fhir.tasmc.health.gov.il/cs/reaction-cml-code",
+              "system": "http://fhir.tasmc.org.il/cs/reaction-cml-code",
               "code": "rash-01"
             },
             {
               "system": "http://snomed.info/sct",
-              "code": "271826008"
+              "code": "271807003",
+              "display": "Eruption"
             }
           ]
         }

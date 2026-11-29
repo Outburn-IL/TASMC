@@ -9,8 +9,7 @@
       }
     ],
     "profile": [
-      "http://fhir.tasmc.org.il/StructureDefinition/tasmc-condition",
-      "http://fhir.tasmc.health.gov.il/StructureDefinition/tasmc-condition"
+      "http://fhir.tasmc.org.il/StructureDefinition/tasmc-condition"
     ]
   },
   "text": {
@@ -44,11 +43,6 @@
         "system": "http://snomed.info/sct",
         "code": "22298006",
         "display": "Myocardial infarction (disorder)"
-      },
-      {
-        "system": "http://fhir.health.gov.il/cs/icd9il",
-        "code": "410.9",
-        "display": "Acute myocardial infarction, unspecified site"
       }
     ]
   },

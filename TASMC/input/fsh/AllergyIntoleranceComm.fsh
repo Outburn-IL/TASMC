@@ -10,23 +10,16 @@ Description: "Sourasky (TASMC) local profile for COMM system allergy intolerance
 * meta.profile ^slicing.discriminator.path = "$this"
 * meta.profile ^slicing.rules = #open
 * meta.profile contains tasmc-comm 0..1
-* meta.profile[tasmc-comm] = "http://fhir.tasmc.health.gov.il/StructureDefinition/comm-allergy-intolerance"
+* meta.profile[tasmc-comm] = "http://fhir.tasmc.org.il/StructureDefinition/comm-allergy-intolerance"
 
 // --- identifier ---
 * identifier 1..*
 * identifier.system 1..1
-* identifier.system = "http://fhir.tasmc.health.gov.il/Identifier/comm-allergy-intolerance" (exactly)
+* identifier.system = "http://fhir.tasmc.org.il/Identifier/comm-allergy-intolerance" (exactly)
 * identifier.value 1..1
 
-// --- code.coding slicing ---
-* code.coding ^slicing.discriminator.type = #value
-* code.coding ^slicing.discriminator.path = "system"
-* code.coding ^slicing.rules = #open
-* code.coding ^slicing.ordered = false
-* code.coding contains cml 1..1
-
-* code.coding[cml].system 1..1
-* code.coding[cml].system = "http://fhir.tasmc.health.gov.il/cs/med-cml-code" (exactly)
-* code.coding[cml].code 1..1
-* code.coding[cml].code = #main-comment (exactly)
-* code.coding[cml].display = "Main comment"
+* code.coding.system 1..1
+* code.coding.system = $sct (exactly)
+* code.coding.code 1..1
+* code.coding.code = #420134006 (exactly)
+* code.coding.display = "Propensity to adverse reaction (finding)" (exactly)

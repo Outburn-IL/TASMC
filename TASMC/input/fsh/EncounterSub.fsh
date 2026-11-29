@@ -17,12 +17,9 @@ Description: "Sourasky (TASMC) inpatient care segment encounter profile with loc
 * identifier[adm].system 1..1
 * identifier[adm].system = "http://fhir.tasmc.org.il/identifier/cml-medical-record" (exactly)
 * identifier[adm].type 1..1
+* identifier[adm].type = http://fhir.health.gov.il/cs/il-core-identifier-type#strong-id
 * identifier[adm].type.coding 1..1
 * identifier[adm].type.coding ^alias = "סוג מזהה - חזק"
-* identifier[adm].type.coding.system 1..1
-* identifier[adm].type.coding.system = "http://fhir.health.gov.il/cs/il-core-identifier-type" (exactly)
-* identifier[adm].type.coding.code 1..1
-* identifier[adm].type.coding.code = #strong-id (exactly)
 * identifier[adm].type.coding.display 1..1
 * identifier[adm].type.coding.display = "Strong Identifier" (exactly)
 
@@ -30,12 +27,9 @@ Description: "Sourasky (TASMC) inpatient care segment encounter profile with loc
 * identifier[adm-local].system 1..1
 * identifier[adm-local].system = "http://fhir.tasmc.org.il/identifier/cml-medical-record" (exactly)
 * identifier[adm-local].type 1..1
+* identifier[adm-local].type = http://fhir.tasmc.org.il/cs/local-identifier-type#adm
 * identifier[adm-local].type.coding 1..1
 * identifier[adm-local].type.coding ^alias = "סוג מזהה - קבלה"
-* identifier[adm-local].type.coding.system 1..1
-* identifier[adm-local].type.coding.system = "http://fhir.tasmc.org.il/cs/local-identifier-type" (exactly)
-* identifier[adm-local].type.coding.code 1..1
-* identifier[adm-local].type.coding.code = #adm (exactly)
 * identifier[adm-local].type.coding.display 1..1
 * identifier[adm-local].type.coding.display = "admission" (exactly)
 
@@ -43,23 +37,17 @@ Description: "Sourasky (TASMC) inpatient care segment encounter profile with loc
 * identifier[followup].system 1..1
 * identifier[followup].system = "http://fhir.tasmc.org.il/identifier/cml-medical-record" (exactly)
 * identifier[followup].type 1..1
+* identifier[followup].type = http://fhir.tasmc.org.il/cs/local-identifier-type#followup
 * identifier[followup].type.coding 1..1
 * identifier[followup].type.coding ^alias = "סוג מזהה - אשפוז"
-* identifier[followup].type.coding.system 1..1
-* identifier[followup].type.coding.system = "http://fhir.tasmc.org.il/cs/local-identifier-type" (exactly)
-* identifier[followup].type.coding.code 1..1
-* identifier[followup].type.coding.code = #followup (exactly)
 * identifier[followup].type.coding.display 1..1
 * identifier[followup].type.coding.display = "Followup" (exactly)
 
 * identifier[release].system 1..1
 * identifier[release].system = "http://fhir.tasmc.org.il/identifier/cml-medical-record" (exactly)
 * identifier[release].type 1..1
+* identifier[release].type = http://fhir.tasmc.org.il/cs/local-identifier-type#release
 * identifier[release].type.coding 1..1
-* identifier[release].type.coding.system 1..1
-* identifier[release].type.coding.system = "http://fhir.tasmc.org.il/cs/local-identifier-type" (exactly)
-* identifier[release].type.coding.code 1..1
-* identifier[release].type.coding.code = #release (exactly)
 * identifier[release].type.coding.display 1..1
 * identifier[release].type.coding.display = "Release" (exactly)
 

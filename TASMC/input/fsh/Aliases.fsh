@@ -19,7 +19,7 @@ Alias: $lab-order-ident = http://fhir.tasmc.org.il/identifier/labos-order
 Alias: $lab-unit-ident = http://fhir.tasmc.org.il/identifier/tasmc-lab-unit
 Alias: $lab-spec-ident = http://fhir.tasmc.org.il/identifier/labos-specimen-id
 Alias: $prac-ident = http://fhir.tasmc.org.il/identifier/tasmc-practitioners
-Alias: $patient-namer-ident = http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num
+Alias: $patient-namer-ident = http://fhir.tasmc.org.il/identifier/nmr-pat-int-num
 
 // VS
 Alias: $vs-request-code = http://fhir.tasmc.org.il/ValueSet/labos-request-code

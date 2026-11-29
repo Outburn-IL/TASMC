@@ -10,7 +10,7 @@ Description: "Sourasky (TASMC) local profile for conditions and diagnoses, deriv
 * meta.profile ^slicing.discriminator.path = "$this"
 * meta.profile ^slicing.rules = #open
 * meta.profile contains tasmc-condition 0..1
-* meta.profile[tasmc-condition] = "http://fhir.tasmc.health.gov.il/StructureDefinition/tasmc-condition"
+* meta.profile[tasmc-condition] = "http://fhir.tasmc.org.il/StructureDefinition/tasmc-condition"
 
 // --- identifier slicing ---
 * identifier ^slicing.discriminator.type = #value
@@ -27,15 +27,12 @@ Description: "Sourasky (TASMC) local profile for conditions and diagnoses, deriv
 * identifier[row].system 1..1
 * identifier[row].system = "http://fhir.tasmc.org.il/identifier/diagnosis-row-id" (exactly)
 
-// --- category slicing: death marker ---
-* category contains death 0..1
-* category[death].coding 1..*
-* category[death].coding.system 1..1
-* category[death].coding.system = $sct
-* category[death].coding.code 1..1
-* category[death].coding.code = #16100001
-* category[death].coding.display 1..1
-* category[death].coding.display = "Death diagnosis (contextual qualifier) (qualifier value)"
+// // --- category slicing: death marker ---
+// * category contains death 0..1
+// * category[death] = $sct#16100001
+// * category[death].coding 1..*
+// * category[death].coding.display 1..1
+// * category[death].coding.display = "Death diagnosis (contextual qualifier) (qualifier value)"
 
 // --- code.coding slicing ---
 * code.coding ^slicing.discriminator.type = #value

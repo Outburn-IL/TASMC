@@ -9,7 +9,7 @@ Description: "Example of a TASMC death-related condition diagnosis (acute myocar
 
 * meta.security[HDP].system = "http://fhir.health.gov.il/cs/il-hdp-information-buckets"
 * meta.security[HDP].code = #diagnoses
-* meta.profile[tasmc-condition] = "http://fhir.tasmc.health.gov.il/StructureDefinition/tasmc-condition"
+* meta.profile[tasmc-condition] = "http://fhir.tasmc.org.il/StructureDefinition/tasmc-condition"
 
 * identifier[diagnosis].system = "http://fhir.tasmc.org.il/identifier/diagnosis"
 * identifier[diagnosis].value = "DIAG-2024-98765"
@@ -22,17 +22,11 @@ Description: "Example of a TASMC death-related condition diagnosis (acute myocar
 
 * category[ilcore].coding = http://terminology.hl7.org/CodeSystem/condition-category#encounter-diagnosis "Encounter Diagnosis"
 
-* category[death].coding.system = $sct
-* category[death].coding.code = #16100001
-* category[death].coding.display = "Death diagnosis (contextual qualifier) (qualifier value)"
+* category[+].coding = $sct#16100001 "Death diagnosis (contextual qualifier) (qualifier value)"
 
 * code.coding[sct].system = $sct
 * code.coding[sct].code = #22298006
 * code.coding[sct].display = "Myocardial infarction (disorder)"
-
-* code.coding[icd9].system = "http://fhir.health.gov.il/cs/icd9il"
-* code.coding[icd9].code = #410.9
-* code.coding[icd9].display = "Acute myocardial infarction, unspecified site"
 
 * subject.reference = "Patient/tasmc-patient-example"
 

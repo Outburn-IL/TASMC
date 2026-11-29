@@ -3,8 +3,7 @@
   "id": "tasmc-comm-allergy-01",
   "meta": {
     "profile": [
-      "http://fhir.tasmc.org.il/StructureDefinition/comm-allergy-intolerance",
-      "http://fhir.tasmc.health.gov.il/StructureDefinition/comm-allergy-intolerance"
+      "http://fhir.tasmc.org.il/StructureDefinition/comm-allergy-intolerance"
     ],
     "security": [
       {
@@ -20,7 +19,7 @@
   },
   "identifier": [
     {
-      "system": "http://fhir.tasmc.health.gov.il/Identifier/comm-allergy-intolerance",
+      "system": "http://fhir.tasmc.org.il/Identifier/comm-allergy-intolerance",
       "value": "COMM-AI-001",
       "type": {
         "coding": [
@@ -36,14 +35,9 @@
   "code": {
     "coding": [
       {
-        "system": "http://fhir.tasmc.health.gov.il/cs/med-cml-code",
-        "code": "main-comment",
-        "display": "Main comment"
-      },
-      {
         "system": "http://snomed.info/sct",
-        "code": "419199007",
-        "display": "Allergy to substance (disorder)"
+        "code": "420134006",
+        "display": "Propensity to adverse reaction (finding)"
       }
     ]
   },

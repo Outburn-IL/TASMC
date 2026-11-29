@@ -54,6 +54,10 @@ Description: "Sourasky inpatient care segment encounter — cardiology ward stay
 * period.start = "2026-04-11T02:00:00+03:00"
 * period.end = "2026-04-14T00:30:00+03:00"
 
+* reasonCode.coding.system = "http://snomed.info/sct"
+* reasonCode.coding.code = #22298006
+* reasonCode.coding.display = "Myocardial infarction (disorder)"
+
 * location[nursing-unit].location.reference = "Location/LOC.20"
 * location[nursing-unit].status = #completed
 * location[nursing-unit].physicalType.coding.system = "http://fhir.health.gov.il/cs/il-core-location-physical-type"
