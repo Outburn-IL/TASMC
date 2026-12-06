@@ -27,10 +27,7 @@ Description: "Example of a TASMC death-related condition diagnosis (acute myocar
 
 * category[+].coding = $sct#16100001 "Death diagnosis (contextual qualifier) (qualifier value)"
 
-* code.coding[sct].system = $sct
-* code.coding[sct].code = #22298006
-* code.coding[sct].display = "Myocardial infarction (disorder)"
-
+// No SNOMED coding: per S2T, code.coding[sct] is only populated when category != death-diagnosis
 * code.coding[icd9].system = "http://fhir.tasmc.org.il/codeSystem/icd9"
 * code.coding[icd9].code = #410.9
 * code.coding[icd9].display = "Acute myocardial infarction, unspecified site"
