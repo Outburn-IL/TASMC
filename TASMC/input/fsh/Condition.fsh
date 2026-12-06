@@ -22,10 +22,20 @@ Description: "Sourasky (TASMC) local profile for conditions and diagnoses, deriv
     row 1..1
 
 * identifier[diagnosis].system 1..1
-* identifier[diagnosis].system = "http://fhir.tasmc.org.il/identifier/diagnosis" (exactly)
+* identifier[diagnosis].system = "http://fhir.tasmc.org.il/identifier/diagnosis-id-cml" (exactly)
+* identifier[diagnosis].value 1..1
+* identifier[diagnosis].type.coding.system 1..1
+* identifier[diagnosis].type.coding.system = "http://fhir.health.gov.il/cs/il-core-identifier-type" (exactly)
+* identifier[diagnosis].type.coding.code 1..1
+* identifier[diagnosis].type.coding.code = #strong-id (exactly)
+* identifier[diagnosis].type.coding.display 1..1
+* identifier[diagnosis].type.coding.display = "Strong Identifier" (exactly)
 
 * identifier[row].system 1..1
-* identifier[row].system = "http://fhir.tasmc.org.il/identifier/diagnosis-row-id" (exactly)
+* identifier[row].system = "http://fhir.tasmc.org.il/identifier/diagnosis-row-id-cml" (exactly)
+
+// --- clinicalStatus ---
+* clinicalStatus.coding.code 1..1
 
 // // --- category slicing: death marker ---
 // * category contains death 0..1
@@ -41,11 +51,19 @@ Description: "Sourasky (TASMC) local profile for conditions and diagnoses, deriv
 * code.coding ^slicing.ordered = false
 * code.coding contains
     sct 0..1 and
-    icd9 0..1
+    icd9 0..1 and
+    icd10 0..1
 
 * code.coding[sct].system 1..1
 * code.coding[sct].system = $sct (exactly)
 * code.coding[sct].code 1..1
 
 * code.coding[icd9].system 1..1
-* code.coding[icd9].system = "http://fhir.health.gov.il/cs/icd9il" (exactly)
+* code.coding[icd9].system = "http://fhir.tasmc.org.il/codeSystem/icd9" (exactly)
+* code.coding[icd9].code 1..1
+* code.coding[icd9].display 1..1
+
+* code.coding[icd10].system 1..1
+* code.coding[icd10].system = "http://fhir.tasmc.org.il/codeSystem/icd10" (exactly)
+* code.coding[icd10].code 1..1
+* code.coding[icd10].display 1..1
