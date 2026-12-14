@@ -2,7 +2,7 @@
   "resourceType": "AllergyIntolerance",
   "meta": {
     "profile": [
-      "http://fhir.tasmc.org.il/StructureDefinition/tasmc-med-allergy-intolerance"
+      "http://fhir.tasmc.org.il/StructureDefinition/cml-med-allergy-intolerance"
     ],
     "security": [
       {
@@ -13,7 +13,7 @@
   },
   "identifier": [
     {
-      "system": "http://fhir.tasmc.org.il/Identifier/cml-med-allergy-intolerance",
+      "system": "http://fhir.tasmc.org.il/identifier/cml-med-allergy-intolerance",
       "value": "99887766",
       "type": {
         "coding": [
@@ -56,7 +56,7 @@
         "display": "Allergy to benzylpenicillin (finding)"
       },
       {
-        "system": "http://fhir.tasmc.org.il/cs/med-cml-code",
+        "system": "http://fhir.tasmc.org.il/cs/cml-med-code",
         "code": "cml-123"
       }
     ]
@@ -100,7 +100,7 @@
         {
           "coding": [
             {
-              "system": "http://fhir.tasmc.org.il/cs/reaction-cml-code",
+              "system": "http://fhir.tasmc.org.il/cs/cml-reaction-code",
               "code": "rash-01"
             },
             {

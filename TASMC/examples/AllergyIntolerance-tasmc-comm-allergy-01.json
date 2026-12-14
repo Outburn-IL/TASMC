@@ -3,7 +3,7 @@
   "id": "tasmc-comm-allergy-01",
   "meta": {
     "profile": [
-      "http://fhir.tasmc.org.il/StructureDefinition/comm-allergy-intolerance"
+      "http://fhir.tasmc.org.il/StructureDefinition/cml-remark-allergy-intolerance"
     ],
     "security": [
       {
@@ -19,7 +19,7 @@
   },
   "identifier": [
     {
-      "system": "http://fhir.tasmc.org.il/Identifier/comm-allergy-intolerance",
+      "system": "http://fhir.tasmc.org.il/identifier/cml-remark-allergy-intolerance",
       "value": "COMM-AI-001",
       "type": {
         "coding": [

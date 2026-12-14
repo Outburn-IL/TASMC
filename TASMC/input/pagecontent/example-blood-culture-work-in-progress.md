@@ -98,7 +98,7 @@
         "status": "active",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -164,7 +164,7 @@
         "status": "available",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -244,7 +244,7 @@
         "status": "available",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -435,7 +435,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -559,7 +559,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -683,7 +683,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -807,7 +807,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -931,7 +931,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -1059,7 +1059,7 @@
         "status": "final",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -1186,7 +1186,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -1310,7 +1310,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -1434,7 +1434,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -1563,7 +1563,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"
@@ -1610,7 +1610,7 @@
         },
         "encounter": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/cml-medical-record",
+            "system": "http://fhir.tasmc.org.il/identifier/cml-medical-record",
             "value": "0013046431"
           }
         },
@@ -1730,7 +1730,7 @@
         "status": "preliminary",
         "subject": {
           "identifier": {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "0002380186"
           },
           "type": "Patient"

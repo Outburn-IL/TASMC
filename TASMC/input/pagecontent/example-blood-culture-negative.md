@@ -54,7 +54,7 @@
         "id": "patient-example-002",
         "identifier": [
           {
-            "system": "http://fhir.tasmc.health.gov.il/identifier/nmr-pat-int-num",
+            "system": "http://fhir.tasmc.org.il/identifier/nmr-pat-int-num",
             "value": "987654321"
           }
         ],
